@@ -1,23 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://restaurantemimexico.com/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="es-US" href="https://restaurantemimexico.com/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://restaurantemimexico.com/"/>
-    <image:image><image:loc>https://restaurantemimexico.com/img/hero-spread.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/hero-tacos.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/hero-tacos-coca.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/hero-burger.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/hero-interior.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/hero-front.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/tacos-plate.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/quesadilla.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/grill.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/torta.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/pancakes.jpg</image:loc></image:image>
-    <image:image><image:loc>https://restaurantemimexico.com/img/papa-asada.jpg</image:loc></image:image>
+    <loc>https://mi-mexico-flax.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://mi-mexico-flax.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mi-mexico-flax.vercel.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mi-mexico-flax.vercel.app/"/>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/hero-spread.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/hero-tacos.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/hero-tacos-coca.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/hero-burger.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/hero-interior.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/hero-front.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/tacos-plate.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/quesadilla.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/grill.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/torta.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/pancakes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mi-mexico-flax.vercel.app/img/papa-asada.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mi-mexico-flax.vercel.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://mi-mexico-flax.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mi-mexico-flax.vercel.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mi-mexico-flax.vercel.app/"/>
   </url>
 </urlset>

@@ -1,6 +1,6 @@
 # Restaurante Mi México (Taquería Mi México)
 
-> Family Mexican restaurant and taquería at 10541 W Montecristo Rd, Edinburg, Texas 78541, in the Rio Grande Valley near Mission, Alton and McAllen. Known for tacos, comida corrida (daily plate lunch), quick daily specials and low prices. To-go orders: (956) 386-9004 or (956) 336-8395. Email: claudiatmontes@gmail.com. Website: https://restaurantemimexico.com
+> Family Mexican restaurant and taquería at 10541 W Montecristo Rd, Edinburg, Texas 78541, in the Rio Grande Valley near Mission, Alton and McAllen. Known for tacos, comida corrida (daily plate lunch), quick daily specials and low prices. To-go orders: (956) 386-9004 or (956) 336-8395. Email: claudiatmontes@gmail.com. Website: https://mi-mexico-flax.vercel.app
 
 ## Key facts
 - Name: Restaurante Mi México; also "Taquería Mi México", "Mi México Restaurant y Taquería"
@@ -34,4 +34,5 @@
 Prices subject to change; call to confirm.
 
 ## Pages
-- [Home & menu](https://restaurantemimexico.com/): full menu, specials, photos, FAQ, map
+- [Home & menu](https://mi-mexico-flax.vercel.app/): full menu, specials, photos, FAQ, map
+- [English menu and directions](https://mi-mexico-flax.vercel.app/en/)

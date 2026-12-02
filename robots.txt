@@ -21,4 +21,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://restaurantemimexico.com/sitemap.xml
+Sitemap: https://mi-mexico-flax.vercel.app/sitemap.xml
